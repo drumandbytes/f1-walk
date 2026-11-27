@@ -296,32 +296,32 @@ html, body { height: 100%; font-family: 'Helvetica Neue', Arial, sans-serif; bac
       <p class="about-sub">{{HELP_SUBTITLE}}</p>
 
       <div id="progress-section">
-        <div id="progress-stats">No corners visited yet — enable GPS and start walking.</div>
+        <div id="progress-stats">No corners visited yet, enable GPS and start walking.</div>
         <div id="progress-btn-group">
           <button id="progress-share-btn" onclick="shareProgress()">Share progress</button>
           <button id="progress-reset-btn" onclick="if(confirm('Reset your progress for this circuit? This can\'t be undone.')) resetCircuitProgress();">Reset progress</button>
         </div>
       </div>
-      <p class="progress-note">Stored only on this device (localStorage) — no account, nothing sent anywhere.</p>
+      <p class="progress-note">Stored only on this device (localStorage), no account, nothing sent anywhere.</p>
 
       <div class="help-group">
         <button class="help-toggle" onclick="toggleHelp(this)">▸ Navigation</button>
         <div class="help-body">
-          <p><strong>Prev / Next</strong> — walk corners in racing order.</p>
+          <p><strong>Prev / Next</strong>: walk corners in racing order.</p>
           <p><strong>Tap any marker</strong> on the map to jump directly to that corner.</p>
-          <p><strong>Sector tabs</strong> — skip between the four circuit sections.</p>
-          <p><strong>▾ button</strong> — collapse the info panel to see more map. Reopens automatically at the next corner.</p>
+          <p><strong>Sector tabs</strong>: skip between the four circuit sections.</p>
+          <p><strong>▾ button</strong>: collapse the info panel to see more map. Reopens automatically at the next corner.</p>
         </div>
       </div>
 
       <div class="help-group">
         <button class="help-toggle" onclick="toggleHelp(this)">▸ GPS & auto-advance</button>
         <div class="help-body">
-          <p>Tap <strong>GPS</strong> to enable live tracking. The app measures your distance to the next corner every few seconds using your device's built-in location — nothing is sent externally.</p>
+          <p>Tap <strong>GPS</strong> to enable live tracking. The app measures your distance to the next corner every few seconds using your device's built-in location, nothing is sent externally.</p>
           <p>When you're within <strong>40 metres</strong> of a corner, its marker turns orange. When you're within <strong>25 metres</strong> of the next corner, the panel auto-advances.</p>
-          <p>Use the <strong>Auto</strong> button to turn auto-advance on or off — useful if you want to explore freely without the panel switching.</p>
+          <p>Use the <strong>Auto</strong> button to turn auto-advance on or off, useful if you want to explore freely without the panel switching.</p>
           <p>The screen stays on automatically while GPS is active.</p>
-          <p>Battery/CPU impact is negligible — same as having Maps open.</p>
+          <p>Battery/CPU impact is negligible, same as having Maps open.</p>
         </div>
       </div>
 
@@ -329,7 +329,7 @@ html, body { height: 100%; font-family: 'Helvetica Neue', Arial, sans-serif; bac
         <button class="help-toggle" onclick="toggleHelp(this)">▸ Offline & roaming</button>
         <div class="help-body">
           <p>{{HELP_OFFLINE_NOTE}}</p>
-          <p>GPS itself doesn't require internet — your device's location hardware works independently of mobile data.</p>
+          <p>GPS itself doesn't require internet, your device's location hardware works independently of mobile data.</p>
           <p>Map tiles you've already viewed are cached automatically, or download the whole route now while you have signal:</p>
           <p><button class="topbar-btn preload-btn" onclick="preloadTiles()">Download map for offline use</button></p>
           <p class="preload-progress"></p>
@@ -349,7 +349,7 @@ html, body { height: 100%; font-family: 'Helvetica Neue', Arial, sans-serif; bac
           <p><strong>iOS:</strong> Open in Safari → Share → "Add to Home Screen". Opens as a standalone app with no browser chrome.</p>
           <p><strong>Android:</strong> Open in Chrome or Brave → install prompt or browser menu → Add to Home Screen.</p>
           <p>Once installed, the app works fully offline and the screen stays on while GPS is active.</p>
-          <p><strong>⛶ Fullscreen</strong> button available on Android and desktop — including when installed as a PWA. Hidden on iOS where the Fullscreen API is not supported.</p>
+          <p><strong>⛶ Fullscreen</strong> button available on Android and desktop, including when installed as a PWA. Hidden on iOS where the Fullscreen API is not supported.</p>
         </div>
       </div>
 
@@ -357,9 +357,9 @@ html, body { height: 100%; font-family: 'Helvetica Neue', Arial, sans-serif; bac
         <button class="help-toggle" onclick="toggleHelp(this)">▸ Data & attribution</button>
         <div class="help-body">
           <p>Racing line GPS from <a href="https://github.com/bacinger/f1-circuits" target="_blank" rel="noopener" class="link-accent link-accent--bold">bacinger/f1-circuits</a> (MIT licence, OpenStreetMap source). Historical facts are original writing.</p>
-          <p>Unofficial fan project — not affiliated with Formula One Licensing B.V. or any circuit's organising body.</p>
+          <p>Unofficial fan project, not affiliated with Formula One Licensing B.V. or any circuit's organising body.</p>
           <p>Map tiles load from <a href="https://osmfoundation.org/wiki/Privacy_Policy" target="_blank" rel="noopener" class="link-accent">OpenStreetMap</a>'s servers, so they see your IP address and the area you view, as any tile server does. Nothing else leaves your device.</p>
-          <p>When GPS confirms you've started a walk, a one-time anonymous ping (which circuit — no location, no device ID) is sent to count how many people have walked it. That check is protected by <a href="https://www.cloudflare.com/turnstile-privacy-policy/" target="_blank" rel="noopener" class="link-accent">Cloudflare Turnstile</a>, which runs in the background to filter automated traffic.</p>
+          <p>When GPS confirms you've started a walk, a one-time anonymous ping (which circuit, no location, no device ID) is sent to count how many people have walked it. That check is protected by <a href="https://www.cloudflare.com/turnstile-privacy-policy/" target="_blank" rel="noopener" class="link-accent">Cloudflare Turnstile</a>, which runs in the background to filter automated traffic.</p>
           <div class="data-pills" style="margin-top:8px"><span class="data-pill">✓ GPS stays on-device</span><span class="data-pill">✓ No cookies</span><span class="data-pill">✓ Cookieless analytics only</span><span class="data-pill">✓ Visit ping has no ID attached</span></div>
         </div>
       </div>
@@ -367,7 +367,7 @@ html, body { height: 100%; font-family: 'Helvetica Neue', Arial, sans-serif; bac
       <div class="help-group">
         <button class="help-toggle" onclick="toggleHelp(this)">▸ Issues & feedback</button>
         <div class="help-body">
-          <p>Found a corner that's off? A fact that's wrong? <a href="https://github.com/drumandbytes/f1-walk/issues" target="_blank" rel="noopener" class="link-accent link-accent--bold">Open an issue on GitHub</a> — corrections welcome.</p>
+          <p>Found a corner that's off? A fact that's wrong? <a href="https://github.com/drumandbytes/f1-walk/issues" target="_blank" rel="noopener" class="link-accent link-accent--bold">Open an issue on GitHub</a>, corrections welcome.</p>
         </div>
       </div>
 
@@ -383,11 +383,11 @@ html, body { height: 100%; font-family: 'Helvetica Neue', Arial, sans-serif; bac
       <div class="welcome-steps">
 {{WELCOME_STEPS}}
       </div>
-      <p style="font-size:12px;color:#bba040;margin-top:14px;padding:11px 13px;border:1px solid #4a3a00;border-radius:5px;background:#1a1400;line-height:1.5;">⬇ <strong style="color:#ffd700;">Install as an app</strong> — Safari → Share → "Add to Home Screen" on iOS, or Chrome/Brave on Android. Works offline after first load.</p>
+      <p style="font-size:12px;color:#bba040;margin-top:14px;padding:11px 13px;border:1px solid #4a3a00;border-radius:5px;background:#1a1400;line-height:1.5;">⬇ <strong style="color:#ffd700;">Install as an app</strong>: Safari → Share → "Add to Home Screen" on iOS, or Chrome/Brave on Android. Works offline after first load.</p>
       <p style="margin-top:10px;"><button class="topbar-btn preload-btn" onclick="preloadTiles()">Download map for offline use</button></p>
       <p class="preload-progress" style="font-size:12px;"></p>
       <hr class="welcome-divider">
-      <p style="font-size:11px;color:#3a3a3a;">No cookies. GPS stays on your device. Fan project — not affiliated with F1 or any circuit's organisers.</p>
+      <p style="font-size:11px;color:#3a3a3a;">No cookies. GPS stays on your device. Fan project, not affiliated with F1 or any circuit's organisers.</p>
       <button class="welcome-start" onclick="startWalk()">Start the walk →</button>
       <button class="welcome-skip" onclick="dismissWelcome()">Skip intro</button>
     </div>
@@ -539,7 +539,7 @@ function updateProgressUI() {
   if (!el) return;
   const visitedCount = progress.visited.length;
   el.textContent = visitedCount === 0
-    ? 'No corners visited yet — enable GPS and start walking.'
+    ? 'No corners visited yet, enable GPS and start walking.'
     : `${visitedCount} / ${stops.length} corners visited` + (progress.bestTimeMs !== null ? ` · Best walk: ${formatDuration(progress.bestTimeMs)}` : '');
 }
 function showCompletionToast(elapsedMs, isNewBest) {
@@ -572,7 +572,7 @@ function decodeSharedProgress(code) {
 }
 async function shareProgress() {
   const progress = getCircuitProgress();
-  if (progress.visited.length === 0) { alert('Nothing to share yet — visit a corner first.'); return; }
+  if (progress.visited.length === 0) { alert('Nothing to share yet, visit a corner first.'); return; }
   const url = new URL(location.href);
   url.search = '';
   url.searchParams.set('share', encodeProgressForShare(progress));
@@ -660,7 +660,7 @@ function jumpTo(idx) {
   badge.style.background = c.isSF ? "#c8960c" : ACCENT;
   document.getElementById("corner-name").textContent = c.name;
   document.getElementById("corner-meta").textContent =
-    `Sector ${c.sector} — ${sectors.find(s=>s.id===c.sector)?.name||""} · ${c.dist} km`;
+    `Sector ${c.sector}, ${sectors.find(s=>s.id===c.sector)?.name||""} · ${c.dist} km`;
   document.getElementById("corner-desc").textContent = c.desc;
   document.getElementById("s-speed").textContent = c.speed ?? "—";
   document.getElementById("s-gear").textContent = c.gear ?? "—";
@@ -830,7 +830,7 @@ async function preloadTiles() {
   }
   setProgressText(`0 / ${totalTiles}`);
   await Promise.all(Array.from({length: CONCURRENCY}, worker));
-  setProgressText(failed ? `Done (${failed} tiles failed — try again if offline use seems incomplete)` : `Done — ${totalTiles} tiles cached`);
+  setProgressText(failed ? `Done (${failed} tiles failed, try again if offline use seems incomplete)` : `Done, ${totalTiles} tiles cached`);
   btns.forEach(b => b.disabled = false);
   preloadRunning = false;
 }
@@ -962,7 +962,7 @@ initMap();
 showSharedProgressIfPresent();
 </script>
 
-<!-- SEO: static crawlable content — visually hidden, fully indexed -->
+<!-- SEO: static crawlable content, visually hidden, fully indexed -->
 <section id="seo-content" aria-hidden="true" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;">
 {{SEO_CONTENT}}
 </section>
