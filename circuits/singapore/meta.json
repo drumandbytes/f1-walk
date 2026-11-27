@@ -18,9 +18,9 @@
   "quirkBody": "Marina Bay's layout changed substantially in 2023: a technical waterfront section was demolished and replaced with a straight, cutting the corner count from 23 to 19. Corner positions in this app are still being validated against the current track, treat exact placements as provisional for now.",
   "welcomeSub": "Walk all 19 corners of the Marina Bay Street Circuit, home of F1's first night race.",
   "welcomeSteps": [
-    "<strong>Start at the S/F marker</strong> beside the Singapore Flyer — that's where the race starts and ends each lap.",
-    "<strong>Enable GPS</strong> and the app follows you — auto-advancing to the next corner as you approach. Orange markers mean you're close. Use <strong>Auto</strong> to toggle this.",
-    "<strong>Works offline</strong> — once loaded, the map and app work without internet. Useful as a general Singapore GPS map if roaming doesn't work.",
+    "<strong>Start at the S/F marker</strong> beside the Singapore Flyer, that's where the race starts and ends each lap.",
+    "<strong>Enable GPS</strong> and the app follows you, auto-advancing to the next corner as you approach. Orange markers mean you're close. Use <strong>Auto</strong> to toggle this.",
+    "<strong>Works offline</strong>: once loaded, the map and app work without internet. Useful as a general Singapore GPS map if roaming doesn't work.",
     "<strong>Tap Help</strong> anytime for full details on all features."
   ],
   "slug": "singapore"

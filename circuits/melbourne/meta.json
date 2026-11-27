@@ -18,9 +18,9 @@
   "quirkBody": "Albert Park Lake is home to a breeding population of black swans, which frequently wander onto the road, sometimes with up to five cygnets in tow, causing traffic delays for everyday drivers around the park, race weekend or not.",
   "welcomeSub": "Walk all 14 corners of the Albert Park Circuit, looping Albert Park Lake just south of Melbourne's CBD.",
   "welcomeSteps": [
-    "<strong>Start at the S/F marker</strong> on Lakeside Drive — that's where the race starts and ends each lap.",
-    "<strong>Enable GPS</strong> and the app follows you — auto-advancing to the next corner as you approach. Orange markers mean you're close. Use <strong>Auto</strong> to toggle this.",
-    "<strong>Works offline</strong> — once loaded, the map and app work without internet. Useful as a general Albert Park GPS map if roaming doesn't work.",
+    "<strong>Start at the S/F marker</strong> on Lakeside Drive, that's where the race starts and ends each lap.",
+    "<strong>Enable GPS</strong> and the app follows you, auto-advancing to the next corner as you approach. Orange markers mean you're close. Use <strong>Auto</strong> to toggle this.",
+    "<strong>Works offline</strong>: once loaded, the map and app work without internet. Useful as a general Albert Park GPS map if roaming doesn't work.",
     "<strong>Tap Help</strong> anytime for full details on all features."
   ],
   "slug": "melbourne"

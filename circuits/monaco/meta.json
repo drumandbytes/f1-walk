@@ -18,9 +18,9 @@
   "quirkBody": "There is a <strong>pedestrian path along the full 172 metres</strong> of the tunnel on the left-hand side (walking in racing direction). You can walk the entire tunnel section alongside the racing line.",
   "welcomeSub": "Walk all 19 corners of the Circuit de Monaco with historical facts and live GPS.",
   "welcomeSteps": [
-    "<strong>Start at the S/F marker</strong> on Boulevard Albert 1er — that's where the race starts and ends each lap.",
-    "<strong>Enable GPS</strong> and the app follows you — auto-advancing to the next corner as you approach. Orange markers mean you're close. Use <strong>Auto</strong> to toggle this.",
-    "<strong>Works offline</strong> — once loaded, the map and app work without internet. Useful as a general Monaco GPS map if roaming doesn't work.",
+    "<strong>Start at the S/F marker</strong> on Boulevard Albert 1er, that's where the race starts and ends each lap.",
+    "<strong>Enable GPS</strong> and the app follows you, auto-advancing to the next corner as you approach. Orange markers mean you're close. Use <strong>Auto</strong> to toggle this.",
+    "<strong>Works offline</strong>: once loaded, the map and app work without internet. Useful as a general Monaco GPS map if roaming doesn't work.",
     "<strong>Tap Help</strong> anytime for full details on all features."
   ],
   "slug": "monaco"
