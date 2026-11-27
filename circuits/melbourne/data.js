@@ -55,23 +55,23 @@ const stops = [
     facts:[
       {icon:'🏁',tag:'fact',title:'5.278 km, 14 corners',text:"The Albert Park Circuit is <strong>5.278 km</strong> long with 14 turns, raced clockwise. It's one of the shortest circuits on the calendar by lap time but among the highest-speed street circuits, after a full resurface and reprofile ahead of 2022."},
       {icon:'🦢',tag:'fact',title:'Shared with black swans',text:"Albert Park Lake is home to a breeding population of <strong>black swans</strong>, which regularly wander onto the road, sometimes with up to five cygnets in tow, holding up everyday traffic around the park, race week or not."},
-      {icon:'🔁',tag:'fact',title:'A circuit that reversed direction',text:"When Albert Park was rebuilt for Melbourne's first race in 1996, the direction of travel was reversed from the original 1950s configuration, the modern circuit runs clockwise where the historic one ran anticlockwise."},
+      {icon:'🔁',tag:'fact',title:'A circuit that reversed direction',text:"When Albert Park was rebuilt for Melbourne's first race in 1996, the direction of travel was reversed from the original 1950s configuration; the modern circuit runs clockwise where the historic one ran anticlockwise."},
     ]},
   { id:1, label:'T1', name:'Jones',
     ...rl(11), sector:1, speed:null, gear:null, dist:'0.34',
     desc:'A sharp right-hander that kicks off the lap, with a blind apex that makes it a notorious first-lap bottleneck.',
     facts:[
-      {icon:'🏆',tag:'fact',title:"Named for Australia's first F1 champion",text:"This corner is named <strong>Jones</strong>, after Alan Jones, who won the 1980 World Championship with Williams, the Jones Grandstand sits right alongside it."},
+      {icon:'🏆',tag:'fact',title:"Named for Australia's first F1 champion",text:"This corner is named <strong>Jones</strong>, after Alan Jones, who won the 1980 World Championship with Williams; the Jones Grandstand sits right alongside it."},
     ]},
   { id:2, label:'T2', name:'Brabham',
     ...rl(18), sector:1, speed:null, gear:null, dist:'0.43',
     desc:'A fast, sweeping left where drivers open the DRS on the way out.',
     facts:[
-      {icon:'🏆',tag:'fact',title:'Named for a three-time champion',text:"Named after <strong>Sir Jack Brabham</strong>, the Australian who won three World Championships (1959, 1960, 1966), still the only driver in F1 history to win a title in a car of his own construction."},
+      {icon:'🏆',tag:'fact',title:'Named for a three-time champion',text:"Named after <strong>Sir Jack Brabham</strong>, the Australian who won three World Championships (1959, 1960, 1966); still the only driver in F1 history to win a title in a car of his own construction."},
     ]},
   { id:3, label:'T3', name:'Turn 3',
     ...rl(43), sector:1, speed:110, gear:null, dist:'1.07',
-    desc:'Heavy braking into a tight right-hander, one of the more reliable overtaking spots on the lap.',
+    desc:'Heavy braking into a tight right-hander; one of the more reliable overtaking spots on the lap.',
     facts:[]},
   { id:4, label:'T4', name:'Turn 4',
     ...rl(49), sector:1, speed:null, gear:null, dist:'1.20',
@@ -95,13 +95,13 @@ const stops = [
     ...rl(88), sector:2, speed:null, gear:null, dist:'2.16',
     desc:"A right-hand kink taken flat, named for three-time champion Niki Lauda, leading onto the circuit's longest flat-out section.",
     facts:[
-      {icon:'📐',tag:'record',title:'1.3 km at over 330 km/h',text:"From here, cars run flat out for roughly <strong>1.3 km</strong> along Lakeside Drive at speeds over 330 km/h, this stretch used to end in a chicane (the old Turns 9 and 10), removed in 2022 to create the longest, fastest section on the lap."},
+      {icon:'📐',tag:'record',title:'1.3 km at over 330 km/h',text:"From here, cars run flat out for roughly <strong>1.3 km</strong> along Lakeside Drive at speeds over 330 km/h; this stretch used to end in a chicane (the old Turns 9 and 10), removed in 2022 to create the longest, fastest section on the lap."},
     ]},
   { id:9, label:'T9', name:'Turn 9',
     ...rl(132), sector:2, speed:null, gear:null, dist:'3.30',
     desc:"A high-speed left-hander, until 2022 this was the entry to a chicane (then numbered Turn 11); the chicane before it was removed and this corner renumbered down by two.",
     facts:[
-      {icon:'⚡',tag:'record',title:'The highest G-forces of the season',text:"Drivers experience roughly <strong>5.1G</strong> through this new high-speed left-right, the highest cornering forces recorded anywhere on the 2025 calendar."},
+      {icon:'⚡',tag:'record',title:'The highest G-forces of the season',text:"Drivers experience roughly <strong>5.1G</strong> through this new high-speed left-right; the highest cornering forces recorded anywhere on the 2025 calendar."},
     ]},
   { id:10, label:'T10', name:'Turn 10',
     ...rl(137), sector:2, speed:null, gear:null, dist:'3.40',
@@ -121,7 +121,7 @@ const stops = [
     facts:[]},
   { id:14, label:'T14', name:'Prost',
     ...rl(195), sector:3, speed:null, gear:null, dist:'4.76',
-    desc:"A sweeping right-hander under power, named for four-time champion Alain Prost, leading onto the main straight, a strong exit here matters for the whole of next lap.",
+    desc:"A sweeping right-hander under power, named for four-time champion Alain Prost, leading onto the main straight; a strong exit here matters for the whole of next lap.",
     facts:[]},
 ];
 

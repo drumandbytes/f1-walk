@@ -45,7 +45,7 @@ const SF_POS = [40.372688, 49.853247];
 const stops = [
   { id:0, label:'S/F', name:'Start / Finish Line', isSF:true,
     ...rl(0), sector:0, speed:null, gear:null, dist:'0.00',
-    desc:'Neftchilar Avenue, on the Caspian seafront, this is also part of the longest straight in Formula 1, so cars are already at very high speed as they cross the line.',
+    desc:'Neftchilar Avenue, on the Caspian seafront; this is also part of the longest straight in Formula 1, so cars are already at very high speed as they cross the line.',
     facts:[
       {icon:'🏁',tag:'fact',title:'6.003 km, 20 corners',text:'Baku City Circuit is <strong>6.003 km</strong> long with <strong>20 turns</strong>: the fourth-longest circuit on the F1 calendar, behind Spa, Las Vegas, and Jeddah. First held in 2016 as the European Grand Prix, it became the Azerbaijan Grand Prix from 2017.'},
       {icon:'🏙',tag:'fact',title:'A circuit through a capital city',text:'The track runs along the Caspian Sea seafront and through the walled <strong>Old City (Icherisheher)</strong>, a UNESCO World Heritage Site, before opening onto the longest straight in Formula 1.'},
@@ -55,7 +55,7 @@ const stops = [
     ...rl(6), sector:1, speed:120, gear:2, dist:'0.18',
     desc:'A 90-degree left-hander, heavy on the brakes at the end of the long start/finish straight.',
     facts:[
-      {icon:'📏',tag:'fact',title:'One of the shortest sprints to Turn 1',text:"Cars are hard on the brakes for this 90-degree left within seconds of the start, one of the shortest runs from the line to a first corner anywhere on the calendar."},
+      {icon:'📏',tag:'fact',title:'One of the shortest sprints to Turn 1',text:"Cars are hard on the brakes for this 90-degree left within seconds of the start; one of the shortest runs from the line to a first corner anywhere on the calendar."},
       {icon:'🏆',tag:'overtake',title:'2024: Piastri takes the lead',text:"On lap 20, <strong>Oscar Piastri</strong> swooped past <strong>Charles Leclerc</strong> into Turn 1 for the race lead, going on to win, McLaren's first Baku victory, and a result that put them top of the Constructors' Championship for the first time since 2014."},
       {icon:'💥',tag:'crash',title:'2018: Red Bulls collide',text:"On lap 40, <strong>Daniel Ricciardo</strong> ran into the back of team-mate <strong>Max Verstappen</strong> here while trying to pass, putting both Red Bulls out of the race. It was their third coming-together of the afternoon, Christian Horner reprimanded both drivers afterwards."},
       {icon:'💥',tag:'crash',title:"2021: Hamilton's late-race mistake",text:"Fighting for the win on a late restart, <strong>Lewis Hamilton</strong> accidentally hit his 'brake magic' button, altering his brake balance, and missed the braking point here, ending a run of 55 consecutive points finishes."},
@@ -64,15 +64,15 @@ const stops = [
     ...rl(17), sector:1, speed:95, gear:2, dist:'0.52',
     desc:'Another 90-degree left, straight off the back of Turn 1, leading onto the first DRS straight.',
     facts:[
-      {icon:'💥',tag:'crash',title:'2025: Bearman clips the wall',text:"<strong>Oliver Bearman's</strong> rear end stepped out exiting Turn 2 in Q2, striking the barrier, one of a record six red flags across that qualifying session, the most in F1 history."},
+      {icon:'💥',tag:'crash',title:'2025: Bearman clips the wall',text:"<strong>Oliver Bearman's</strong> rear end stepped out exiting Turn 2 in Q2, striking the barrier; one of a record six red flags across that qualifying session, the most in F1 history."},
       {icon:'📖',tag:'fact',title:"A Russian poet's monument on this street",text:"This corner turns onto <strong>Pushkin Street</strong>, home to a monument of the Russian poet unveiled in 2001 as a gift from Russia marking the 10th anniversary of Azerbaijan's independence, sculpted by Yuri Orekhov, his final work."},
     ]},
   { id:3, label:'T3', name:'Turn 3',
     ...rl(40), sector:1, speed:100, gear:2, dist:'1.38',
-    desc:'A right-angled left with a wide escape road, one that sees plenty of visitors across a race weekend.',
+    desc:'A right-angled left with a wide escape road; one that sees plenty of visitors across a race weekend.',
     facts:[
       {icon:'💥',tag:'crash',title:'2024: Pérez and Sainz collide',text:"On the penultimate lap, <strong>Sergio Pérez</strong> and <strong>Carlos Sainz</strong> tangled while fighting for third place on the run down to Turn 3, both hitting the barrier at high speed and retiring on the spot."},
-      {icon:'💥',tag:'crash',title:'2025: Piastri in qualifying',text:"<strong>Oscar Piastri</strong> missed the apex here in Q3 and hit the opposite barrier, one of six red flags in a session that set F1's all-time record."},
+      {icon:'💥',tag:'crash',title:'2025: Piastri in qualifying',text:"<strong>Oscar Piastri</strong> missed the apex here in Q3 and hit the opposite barrier; one of six red flags in a session that set F1's all-time record."},
     ]},
   { id:4, label:'T4', name:'Turn 4',
     ...rl(47), sector:1, speed:95, gear:2, dist:'1.60',
@@ -86,13 +86,13 @@ const stops = [
     desc:'A left-hander, immediately compromised by the switchback that follows at Turn 6.',
     facts:[
       {icon:'💥',tag:'crash',title:'2023: Leclerc crashes, still takes pole',text:"<strong>Charles Leclerc</strong> locked up and crashed out here on his final lap of the Sprint Shootout, and still secured pole position."},
-      {icon:'🎭',tag:'fact',title:"A museum of Azerbaijani theatre",text:"The road here runs past the <strong>Azerbaijan State Theatre Museum</strong>, founded in 1934 and later named for playwright Jafar Jabbarli, its archive holds around 135,000 items, from costumes and set designs to the private papers of 700 theatre figures."},
+      {icon:'🎭',tag:'fact',title:"A museum of Azerbaijani theatre",text:"The road here runs past the <strong>Azerbaijan State Theatre Museum</strong>, founded in 1934 and later named for playwright Jafar Jabbarli; its archive holds around 135,000 items, from costumes and set designs to the private papers of 700 theatre figures."},
     ]},
   { id:6, label:'T6', name:'Turn 6',
     ...rl(60), sector:1, speed:95, gear:2, dist:'2.00',
     desc:'An instant switchback right after Turn 5, with the wall pinching in on exit.',
     facts:[
-      {icon:'💥',tag:'crash',title:"2025: The championship leader's disastrous day",text:"<strong>Oscar Piastri</strong>, then leading the championship, jumped the start and triggered anti-stall, dropping to last place, then crashed here on lap 1 for good measure."},
+      {icon:'💥',tag:'crash',title:"2025: The championship leader's disastrous day",text:"<strong>Oscar Piastri</strong>, then leading the championship, jumped the start and triggered anti-stall, dropping to last place; then crashed here on lap 1 for good measure."},
     ]},
   { id:7, label:'T7', name:'Turn 7',
     ...rl(73), sector:1, speed:75, gear:2, dist:'2.39',
@@ -116,7 +116,7 @@ const stops = [
     ]},
   { id:10, label:'T10', name:'Turn 10',
     ...rl(83), sector:2, speed:115, gear:2, dist:'2.65',
-    desc:'Still inside the castle walls, one steering line only, with no room to correct a mistake.',
+    desc:'Still inside the castle walls; one steering line only, with no room to correct a mistake.',
     facts:[
       {icon:'💥',tag:'crash',title:"2016: Hamilton's Q3 heartbreaker",text:"With just two minutes left in Q3, <strong>Lewis Hamilton</strong> clipped the barrier here, breaking his front suspension and triggering a red flag that ended the session."},
     ]},
@@ -124,7 +124,7 @@ const stops = [
     ...rl(86), sector:2, speed:95, gear:2, dist:'2.68',
     desc:'The castle sequence ends here as the track opens up again, near the top of the hill.',
     facts:[
-      {icon:'🏎',tag:'fact',title:'A cambered blind corner',text:"Turn 11 is cambered and blind on entry, the last of the tight castle corners before the track opens into the faster sweepers that follow."},
+      {icon:'🏎',tag:'fact',title:'A cambered blind corner',text:"Turn 11 is cambered and blind on entry; the last of the tight castle corners before the track opens into the faster sweepers that follow."},
     ]},
   { id:12, label:'T12', name:'Turn 12',
     ...rl(89), sector:2, speed:110, gear:2, dist:'2.74',
@@ -144,11 +144,11 @@ const stops = [
     ...rl(109), sector:2, speed:295, gear:8, dist:'3.37',
     desc:'The second left-hand kink of the pair, still flat out over the crest.',
     facts:[
-      {icon:'🏛',tag:'fact',title:'A lap through Baku\'s architecture',text:"In one lap, the circuit passes preserved ruins of the Old City, Soviet-era apartment blocks, and glass-fronted modern skyscrapers, a cross-section of Baku's history in 6 kilometres."},
+      {icon:'🏛',tag:'fact',title:'A lap through Baku\'s architecture',text:"In one lap, the circuit passes preserved ruins of the Old City, Soviet-era apartment blocks, and glass-fronted modern skyscrapers; a cross-section of Baku's history in 6 kilometres."},
     ]},
   { id:15, label:'T15', name:'Turn 15',
     ...rl(115), sector:2, speed:95, gear:2, dist:'3.60',
-    desc:'Hard on the brakes as the track drops downhill into this left-hander, the exit wall here punishes any mistake.',
+    desc:'Hard on the brakes as the track drops downhill into this left-hander; the exit wall here punishes any mistake.',
     facts:[
       {icon:'💥',tag:'crash',title:"Baku's most-crashed corner",text:"This downhill braking zone has claimed cars in practice sessions across multiple years: <strong>Daniel Ricciardo</strong> and <strong>Felipe Massa</strong> in 2016, and both <strong>Charles Leclerc</strong> and <strong>Max Verstappen</strong> in 2021."},
       {icon:'🎼',tag:'fact',title:'A concert hall inspired by Monte Carlo',text:"This corner passes the <strong>Azerbaijan State Philharmonic Hall</strong>, built in 1910–12 with a design inspired by Monte Carlo's Opera House and Casino, home turf for this app's original circuit. It was renamed in 1937 for composer Muslim Magomayev."},
@@ -158,7 +158,7 @@ const stops = [
     desc:'A fast left-hander that feeds the circuit onto the long run back to the start/finish line.',
     facts:[
       {icon:'🏎',tag:'fact',title:'A big kerb before the longest run',text:"The large exit kerb here can destabilise the car right before the longest full-throttle section of the lap, roughly 1.5 miles (2.4 km) of flat-out running."},
-      {icon:'🎸',tag:'fact',title:'A concert hall shaped like an instrument',text:"Nearby stands the <strong>International Mugham Center</strong>, opened in 2008 and designed around the shape of the tar, the long-necked lute used to perform mugham, the improvised Azerbaijani musical art form recognised by UNESCO as part of humanity's Intangible Cultural Heritage."},
+      {icon:'🎸',tag:'fact',title:'A concert hall shaped like an instrument',text:"Nearby stands the <strong>International Mugham Center</strong>, opened in 2008 and designed around the shape of the tar; the long-necked lute used to perform mugham, the improvised Azerbaijani musical art form recognised by UNESCO as part of humanity's Intangible Cultural Heritage."},
     ]},
   { id:17, label:'T17', name:'Turn 17',
     ...rl(133), sector:3, speed:215, gear:6, dist:'4.14',
@@ -170,13 +170,13 @@ const stops = [
     ...rl(139), sector:3, speed:270, gear:8, dist:'4.38',
     desc:'Still in the slalom, flat out, threading between the walls.',
     facts:[
-      {icon:'🌍',tag:'fact',title:'A city on the old Silk Road',text:"Baku's position on the historic Silk Road trade routes helped make it home to <strong>70 different nationalities</strong> today, a legacy of centuries as a crossroads between Europe and Asia."},
+      {icon:'🌍',tag:'fact',title:'A city on the old Silk Road',text:"Baku's position on the historic Silk Road trade routes helped make it home to <strong>70 different nationalities</strong> today; a legacy of centuries as a crossroads between Europe and Asia."},
     ]},
   { id:19, label:'T19', name:'Turn 19',
     ...rl(144), sector:3, speed:290, gear:8, dist:'4.52',
     desc:'The penultimate kink of the slalom, cars already carrying huge speed.',
     facts:[
-      {icon:'⚡',tag:'record',title:"An unofficial F1 speed record",text:"In 2016 qualifying, <strong>Williams'</strong> own telemetry showed <strong>Valtteri Bottas</strong> hitting <strong>378 km/h (235 mph)</strong> here, the highest speed ever claimed for an F1 car. It's never been official, though: the FIA's own speed trap at this exact spot read a lower 366 km/h for the same lap."},
+      {icon:'⚡',tag:'record',title:"An unofficial F1 speed record",text:"In 2016 qualifying, <strong>Williams'</strong> own telemetry showed <strong>Valtteri Bottas</strong> hitting <strong>378 km/h (235 mph)</strong> here; the highest speed ever claimed for an F1 car. It's never been official, though: the FIA's own speed trap at this exact spot read a lower 366 km/h for the same lap."},
       {icon:'🎤',tag:'fact',title:"A grandson's tribute to a legend",text:"This corner runs past a bronze statue of <strong>Muslim Magomayev</strong>, the Azerbaijani-Soviet singer sometimes called the Soviet Sinatra, unveiled in 2022: decades after the Philharmonic Hall passed at Turn 15 was renamed for his grandfather and namesake, composer Muslim Magomayev."},
     ]},
   { id:20, label:'T20', name:'Turn 20',
