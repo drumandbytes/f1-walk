@@ -1,20 +1,10 @@
 # F1 Circuit Walks
 
-Free, fan-made walking guides to real F1 street circuits — with GPS tracking, historical facts, and offline support. Currently covers Monaco, Baku, Singapore, Las Vegas, and Melbourne.
+Free, fan-made walking guides to real F1 street circuits: Monaco, Baku, Singapore, Las Vegas and Melbourne.
 
 **Live:** [f1walk.drumandbytes.dev](https://f1walk.drumandbytes.dev/?ref=f1walk-readme) · [More Drumandbytes projects](https://drumandbytes.com/projects/?ref=f1walk-readme)
 
----
-
-## What it is
-
-A progressive web app (PWA) that guides you around a real F1 street circuit on foot, corner by corner. Each corner has:
-
-- Apex speed, gear, and distance into the lap
-- Description of the racing line and driving technique
-- Historical facts, famous crashes, and circuit lore
-
-Enable GPS and the app follows you automatically — it advances to the next corner as you approach. A landing page at the site root lets you pick a circuit, see it on a world map, and jump back and forth between circuits.
+A progressive web app that walks you around a circuit corner by corner. Each corner has the apex speed, gear and distance into the lap, a description of the racing line, and history: crashes, lore, who won there. With GPS on, the app advances to the next corner as you approach. A landing page lets you pick a circuit from a world map.
 
 <p>
   <img src="docs/hub.jpg" alt="Landing page: circuit picker with the Monaco layout on a map, plus Baku and Las Vegas walk cards" width="300">
@@ -23,77 +13,53 @@ Enable GPS and the app follows you automatically — it advances to the next cor
 
 ## Features
 
-- **Live GPS tracking** — auto-advances to the next corner when you're within range, with anti-false-positive logic for corners that sit close together
-- **Nearby highlight** — corner markers turn orange as you approach, giving you a heads-up before the panel switches
-- **Auto-advance toggle** — turn automatic corner switching on/off via the Auto button
-- **Offline support** — the app shell, visited map tiles, and an explicit "download map for offline use" button all work without signal after first load
-- **Progress tracking** — visited corners and best lap time are saved locally (device-only, no account) and shown on both the circuit page and the hub's circuit cards
-- **PWA** — install to home screen via Safari on iOS or Chrome/Brave on Android
-- **Screen wake lock** — screen stays on automatically when GPS is active
-- **Fullscreen mode** — available on Android and desktop (hidden on iOS where the API is not supported)
-- **Cookieless** — GPS stays on your device, no cookies, no personal data collected; privacy-friendly Cloudflare Web Analytics (aggregate page views only)
+- GPS auto-advance once you're in range of the next corner, with a guard for corners that sit close together. The Auto button turns it off.
+- Corner markers turn orange as you approach.
+- Works offline after the first load: the app shell, visited map tiles, and an explicit "download map for offline use" button.
+- Visited corners and best lap time are saved on your device (no account) and shown on the circuit page and the hub cards.
+- The screen stays awake while GPS is active. Fullscreen works on Android and desktop, not iOS.
+- No cookies and no personal data. GPS never leaves the device; the only analytics are aggregate page views from Cloudflare Web Analytics.
 
-## Installing as an app
+Install it from Safari (iOS: Share → Add to Home Screen) or Chrome/Brave (Android: install prompt or menu).
 
-**iOS:** Open in Safari → Share → Add to Home Screen
-**Android:** Open in Chrome or Brave → install prompt or browser menu → Add to Home Screen
+GPS uses the browser Geolocation API. Every few seconds it measures the Haversine distance to the next corner and advances once you're close and past the previous one. Battery impact is about the same as keeping Maps open.
 
-## GPS tracking
+## Layout
 
-Uses the browser's built-in Geolocation API. Measures the distance to the next corner every few seconds (Haversine formula) and auto-advances once you're close enough and have moved past the previous corner. Battery/CPU impact is negligible — equivalent to having Maps open.
+`build.js` (plain Node, no dependencies) renders `templates/` plus `circuits/<slug>/` into `dist/`: one flat `dist/<slug>.html` per circuit, plus `dist/index.html` for the hub. `dist/` is not committed.
 
-## Files
+| Path | What it is |
+| --- | --- |
+| `templates/circuit.html`, `templates/hub.html` | Shared page templates |
+| `circuits/<slug>/data.js` | Racing line, corners and facts |
+| `circuits/<slug>/meta.json` | Titles, descriptions, per-circuit copy |
+| `circuits/<slug>/seo.html` | Hidden crawlable content block |
+| `sw.js`, `manifest.json` | Service worker (app shell, OSM tiles) and PWA manifest |
+| `tools/align.html` | Dev-only tool for aligning the racing line and corners against real GPS data |
 
-The site is generated: `templates/circuit.html` is the shared per-circuit template, `templates/hub.html` is the landing page template, and `circuits/<slug>/` holds each circuit's data (racing line, corner facts, meta copy). `build.js` renders one static page per circuit into `dist/<slug>/`, plus the hub into `dist/index.html`.
-
-| Path | Description |
-|------|-------------|
-| `templates/circuit.html` | Shared HTML/CSS/JS template for every circuit page |
-| `templates/hub.html` | Landing page template — circuit picker with a world map |
-| `circuits/<slug>/data.js` | Racing line, corners, and facts for that circuit |
-| `circuits/<slug>/meta.json` | Titles, descriptions, and other per-circuit copy |
-| `circuits/<slug>/seo.html` | Hidden crawlable content block for that circuit |
-| `build.js` | Renders `templates/` + `circuits/` into `dist/` (no dependencies — plain Node) |
-| `dist/` | Build output — generated, not committed |
-| `manifest.json` | PWA manifest (name, icons, display mode) |
-| `sw.js` | Service worker — caches the app shell and OSM map tiles |
-| `tools/align.html` | Dev-only tool for aligning a circuit's racing line and corner positions against real GPS data |
-| `.github/workflows/deploy.yaml` | GitHub Actions CI — builds and deploys to Cloudflare Pages on push to main |
-
-To work on a circuit's content or copy, edit its files under `circuits/<slug>/`, or `templates/circuit.html` / `templates/hub.html` for changes shared across pages, then run `node build.js` and open `dist/<slug>/index.html` (or `dist/index.html` for the hub) to preview.
+To preview a change, run `node build.js` and open the file in `dist/`. `just build`, `just test` and `just deploy` wrap the common commands.
 
 ## Adding a circuit
 
-1. Create `circuits/<slug>/` with `data.js`, `meta.json`, and `seo.html`, following an existing circuit as a reference.
-2. Use `tools/align.html` to align the racing line and corner positions against real map data.
-3. Run `node build.js` and confirm the new page builds and the hub picks it up automatically.
+1. Create `circuits/<slug>/` with `data.js`, `meta.json` and `seo.html`, copying an existing circuit.
+2. Use `tools/align.html` to align the racing line and corner positions against map data.
+3. Run `node build.js`. The hub picks up the new circuit automatically.
 
 ## Deployment
 
-Deployments are handled automatically via GitHub Actions on every push to `main`, which runs `node build.js` and publishes `dist/`. Two secrets are required in the repo settings:
-
-- `CLOUDFLARE_PAGES_API_TOKEN` — org-level secret, the Account API token `dnb-ci-pages-deploy` (Cloudflare Pages Read/Write only), managed in `dnb-cloudflare-tf/tokens.tf`
-- `CLOUDFLARE_ACCOUNT_ID` — found on the Cloudflare Workers & Pages overview page
-
-To deploy manually:
+Pushes to `main` build and publish `dist/` to Cloudflare Pages through GitHub Actions. The workflow needs two secrets: `CLOUDFLARE_PAGES_API_TOKEN` (the org-level `dnb-ci-pages-deploy` token, managed in `dnb-cloudflare-tf/tokens.tf`) and `CLOUDFLARE_ACCOUNT_ID`. To deploy by hand:
 
 ```bash
 node build.js && npx wrangler pages deploy dist --project-name monaco-f1-walk
 ```
 
-## Data & attribution
+## Data and attribution
 
-Racing line GPS from **[bacinger/f1-circuits](https://github.com/bacinger/f1-circuits)** (MIT licence, OpenStreetMap source).
-Map tiles © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
-Historical facts are original writing.
+Racing line GPS from [bacinger/f1-circuits](https://github.com/bacinger/f1-circuits) (MIT, OpenStreetMap source). Map tiles © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). The historical facts are original writing.
 
-## Issues & feedback
+Found a corner that's off or a wrong fact? [Open an issue](https://github.com/drumandbytes/f1-walk/issues).
 
-Found a corner that's off? A fact that's wrong? [Open an issue](https://github.com/drumandbytes/f1-walk/issues) — contributions and corrections welcome.
-
-## Disclaimer
-
-Unofficial fan project. Not affiliated with Formula One Licensing B.V., the Fédération Internationale de l'Automobile, or any circuit's organising body. "Formula 1", "F1", and related marks are trademarks of Formula One Licensing B.V.
+Unofficial fan project, not affiliated with Formula One Licensing B.V., the Fédération Internationale de l'Automobile, or any circuit's organising body. "Formula 1", "F1" and related marks are trademarks of Formula One Licensing B.V.
 
 ## How it was made
 
@@ -101,9 +67,6 @@ Built with the help of an AI coding assistant (Claude). I review and test what g
 
 ## License
 
-MIT — see [LICENSE](LICENSE). Third-party attributions and the fan-project
-disclaimer are collected in [NOTICE](NOTICE).
-
----
+MIT, see [LICENSE](LICENSE). Third-party attributions and the fan-project disclaimer are in [NOTICE](NOTICE).
 
 Made by [Maris](https://drumandbytes.com/?ref=f1walk-readme) · [Buy me a coffee](https://buymeacoffee.com/justmaris)
