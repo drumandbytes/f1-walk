@@ -1,4 +1,4 @@
 [tools]
 # build.js has no deps and deploy installs nothing, so this is the only record
-# of the Node version. 24 matches the reusable workflows' default.
-node = "24"
+# of the Node version. 26 matches the reusable workflows' default.
+node = "26"
