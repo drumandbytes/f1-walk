@@ -13,7 +13,13 @@ const DIST = path.join(ROOT, 'dist');
 const STATIC_ASSETS = ['manifest.json', 'sw.js', 'icon.svg', 'apple-touch-icon.png', '_headers', 'preview.png', 'robots.txt', 'geo.js', 'vendor', '655f7wqht4d6f46nsf4ht25njqcyx5dx.txt', '404.html'];
 
 const SITE_ORIGIN = 'https://f1walk.drumandbytes.dev';
-const PUBLISHER = { '@type': 'Organization', name: 'Drum and Bytes', url: 'https://drumandbytes.com' };
+const PUBLISHER = {
+  '@type': 'Organization',
+  name: 'Drum and Bytes',
+  url: 'https://drumandbytes.com',
+  logo: 'https://drumandbytes.com/content/images/2026/03/logo-1.webp',
+  sameAs: ['https://github.com/drumandbytes'],
+};
 
 // SF_POS without executing data.js (it calls rl(), which only exists in the template)
 function extractSFPos(dataJsSrc) {
